@@ -1,23 +1,25 @@
-import logo from './logo.svg';
+//import logo from './logo.svg';
 import './App.css';
+import Navbar from './Navbar';
+import Hero from './Hero';
+import About from './About';
+import Product from './Product';
+import Gallery from './Gallery';
+import Contact from './Contacts';
+import Footer from './Footer';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Navbar/>
+      <Hero/>
+      <About/>
+      <Gallery/>
+      <Product/>
+      <Contact/>
+      <Footer/>
+     
+
     </div>
   );
 }
